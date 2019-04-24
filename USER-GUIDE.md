@@ -11,6 +11,10 @@ There are 3 tabs at the bottom, marked with names and icons
 - Planner: for the note creator and viewer functionality
 - Search: which allows for input of a city and country code(can use: London GB for testing )
 
+### Home
+- Will display dynamic weather data
+- shows a detailed weather description with temperate and a dynamic weather icon
+
 ### Planner
 - will show and empty screen with a button that allows the user to add a note
 - when clicked the user can input a title and some content for the note
