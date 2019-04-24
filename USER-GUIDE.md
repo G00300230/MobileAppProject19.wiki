@@ -1,6 +1,6 @@
 Welcome to the MobileAppProject19 wiki!
 
-************************************ # User Guide ************************************
+# User Guide
 
 Upon ionic serve --lab the user will be first shown the weather
 - This is set to a default of Dubline IE 
